@@ -1,4 +1,16 @@
-Lab website based on below template
+Lab website based on below template.
+
+## Standalone utility pages
+
+These routes are not linked from the site nav but are useful locally:
+
+| Route | Purpose |
+|---|---|
+| `/logos` | All 7 hex-pixel logos on individual white cards — for screenshotting / presentation export |
+| `/banner-white` | 4 logos in a single horizontal strip on white background |
+| `/banner` | Same strip on dark background |
+
+The hex-pixel animation system lives in `components/hex-animation.tsx` and `components/hero-home.tsx`. Raw pixel coordinates (512 points per logo) are in `data/hex-coordinates/`. The colour utility is `lib/utils/hex-utils.ts`.
 
 # Free React / Next.js landing page template
 
