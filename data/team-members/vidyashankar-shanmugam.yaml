@@ -1,0 +1,27 @@
+index: 7
+alumni: false
+
+name: Vidyashankar Shanmugam
+role: AI Research Engineer
+focus: Building measurement pipelines and agentic tooling that show how AI-generated answers use, cite and distort public health information.
+image: /images/vidya.jpg
+
+expertise:
+  - AI engineering and LLM evaluation
+  - Data pipelines and measurement design
+  - MLOps and cloud-native deployment (Kubernetes, Argo CD)
+
+values:
+  - Plain explanations over jargon
+  - Reproducible, documented work
+  - Short feedback loops with domain experts
+
+currentWork:
+  - Measuring the visibility and citation accuracy of German public health portals in Google AI Overviews and AI chatbots (with BIÖG)
+  - Stakeholder dashboards that turn search, analytics and sampled AI answers into plain-language findings
+
+links:
+  - label: GitHub
+    href: https://github.com/vidyashankar-shanmugam
+  - label: LinkedIn
+    href: https://www.linkedin.com/in/vidyashankar-shanmugam/
